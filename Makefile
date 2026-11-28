@@ -29,6 +29,6 @@ down: ## 로컬 인프라 종료
 
 mock: ## 계약을 Microcks에 등록 (목 갱신)
 	@echo "Microcks 준비 대기 중..."
-	@timeout 180 sh -c 'until curl -fsS -o /dev/null $(MICROCKS_URL); do sleep 3; done'
-	curl -fsS -F "file=@$(SPEC)" \
+	@timeout 180 sh -c 'until curl -fsS -o /dev/null $(MICROCKS_URL) 2>/dev/null; do sleep 3; done'
+	curl -fsS -w '\n' -F "file=@$(SPEC)" \
 		"$(MICROCKS_URL)/api/artifact/upload?mainArtifact=true"
