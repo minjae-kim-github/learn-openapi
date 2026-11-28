@@ -1,0 +1,16 @@
+name: learn-openapi
+
+services:
+  microcks:
+    image: quay.io/microcks/microcks-uber:latest
+    ports:
+      - "8585:8080"
+
+  proxy:
+    image: docker.io/library/haproxy:3.2
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./haproxy/haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro,z
+    depends_on:
+     - microcks

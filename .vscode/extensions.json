@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "redhat.vscode-yaml",
+    "redhat.java",
+    "redhat.vscode-xml",
+    "redhat.vscode-openshift-connector",
+    "EditorConfig.EditorConfig"
+  ]
+}

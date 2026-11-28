@@ -1,0 +1,3 @@
+# vacuum 룰셋 (Spectral 호환 형식)
+extends: [[spectral:oas, recommended]]
+rules: {}
