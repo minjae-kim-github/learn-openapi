@@ -1,5 +1,7 @@
 # learn-openapi
 
+[![ci](https://github.com/minjae-kim-github/learn-openapi/actions/workflows/ci.yaml/badge.svg)](https://github.com/minjae-kim-github/learn-openapi/actions/workflows/ci.yaml)
+
 **계약 우선(Contract-first) API 개발**과 **클라우드 네이티브 배포**를
 Red Hat 생태계에서 널리 쓰이는 오픈소스 도구로 직접 익혀보는 학습 프로젝트입니다.
 
